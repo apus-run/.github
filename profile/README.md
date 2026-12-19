@@ -1,4 +1,4 @@
-![APUS banner](https://github.com/moocss/moocss/blob/master/images/header.png)
+![APUS Go ecosystem banner](./header-apus.png)
 
 [APUS](https://github.com/apus-run) A Powerful Collection Of Kit.
 
