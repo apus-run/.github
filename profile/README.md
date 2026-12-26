@@ -1,6 +1,6 @@
 ![APUS Go ecosystem banner](./header-apus.png)
 
-[APUS](https://github.com/apus-run) A Powerful Collection Of Kit.
+[APUS](https://github.com/apus-run) A Powerful Collection of Core Golang Kits.
 
 | Kit                                                            	| Description                                      |
 | ----------------------------------------------------------------- | ------------------------------------------------ |
